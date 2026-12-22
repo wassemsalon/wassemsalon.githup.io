@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صالون الوسيم | للحلاقة والعناية بالرجل</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root{--gold:#d4af37;--muted:#e0e0e0}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif}
+html,body{
+  width:100%;
+  min-height:100vh;
+  background-color:#111;
+  background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), url('bg.jpg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  color:#fff;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+header{
+  background: rgba(15,15,15,0.75);
+  text-align:center;
+  padding:50px 20px;
+  border-bottom:2px solid var(--gold);
+}
+.logo{font-size:2.6rem;font-weight:900;color:var(--gold);margin-bottom:10px}
+.catch{font-size:1.2rem;font-weight:700;background:rgba(212,175,55,.2);border:1px solid var(--gold);display:inline-block;padding:10px 22px;border-radius:50px;margin:10px 0}
+.addr{color:var(--muted);font-size:1.05rem;margin-bottom:20px}
+.addr span{color:var(--gold);font-weight:700}
+.btn{display:inline-block;background:var(--gold);color:#000;font-weight:900;padding:12px 30px;border-radius:8px;text-decoration:none;font-size:1.1rem}
+.container{max-width:1100px;margin:0 auto;padding:35px 20px}
+.heading{text-align:center;font-size:1.9rem;color:var(--gold);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{
+  background:rgba(20,20,20,0.88);
+  border:1px solid rgba(212,175,55,0.35);
+  border-top:4px solid var(--gold);
+  border-radius:12px;
+  padding:20px;
+}
+.card h3{color:var(--gold);font-size:1.4rem;margin-bottom:15px;text-align:center;border-bottom:1px solid #333;padding-bottom:8px}
+.item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #3a3a3a}
+.item:last-child{border-bottom:none}
+.price{color:var(--gold);font-weight:700;background:rgba(212,175,55,.15);padding:2px 10px;border-radius:6px}
+.notice{
+  text-align:center;
+  margin:30px auto 0;
+  padding:12px;
+  background:rgba(20,20,20,0.9);
+  border:1px dashed var(--gold);
+  border-radius:8px;
+  color:var(--gold);
+  font-weight:700;
+  max-width:550px;
+}
+.booking{
+  background:rgba(20,20,20,0.9);
+  border:1px solid rgba(212,175,55,0.4);
+  border-radius:15px;
+  padding:30px 20px;
+  max-width:520px;
+  margin:40px auto 10px;
+}
+.group{margin-bottom:18px}
+.group label{display:block;margin-bottom:6px;font-weight:700;color:var(--gold)}
+.group input{width:100%;padding:13px;border-radius:8px;border:1px solid #555;background:#111;color:#fff;font-size:1rem}
+.group input:focus{outline:none;border-color:var(--gold)}
+.wa-btn{width:100%;padding:15px;background:#25D366;color:#fff;border:none;border-radius:8px;font-size:1.15rem;font-weight:900;cursor:pointer}
+footer{
+  text-align:center;
+  padding:25px 15px;
+  background:rgba(10,10,10,0.95);
+  border-top:1px solid #333;
+  color:var(--muted);
+  margin-top:35px;
+}
+footer span{color:var(--gold);font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">✂️ صالون الوسيم</div>
+  <div class="catch">✨ أناقتك تبدأ من هنا.. إطلالة تخطف الأنظار ولمسة تليق بوسامتك! ✨</div>
+  <div class="addr">📍 العنوان: <span>شارع عثمان بن عفان - الأميرية - بجانب كافيه حربي</span></div>
+  <a href="#booking" class="btn">احجز دورك الآن</a>
+</header>
+
+<div class="container">
+  <h2 class="heading">قائمة الخدمات والأسعار</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>💇‍♂️ قسم الشعر</h3>
+      <div class="item"><span>قص شعر</span><span class="price">100 ج</span></div>
+      <div class="item"><span>دقن</span><span class="price">50 ج</span></div>
+      <div class="item"><span>دقن + تحديد</span><span class="price">70 ج</span></div>
+      <div class="item"><span>قص أطفال</span><span class="price">80 ج</span></div>
+      <div class="item"><span>توبك</span><span class="price">50 ج</span></div>
+      <div class="item"><span>كيرلي</span><span class="price">60 ج</span></div>
+      <div class="item"><span>استشوار</span><span class="price">70 ج</span></div>
+    </div>
+    <div class="card">
+      <h3>🎨 قسم الصابغات</h3>
+      <div class="item"><span>صابغة أسود</span><span class="price">80 ج</span></div>
+      <div class="item"><span>صابغة بني</span><span class="price">80 ج</span></div>
+      <div class="item"><span>صابغة أشقر خصل</span><span class="price">150 ج</span></div>
+      <div class="item"><span>صابغة سيلفر خصل</span><span class="price">350 ج</span></div>
+      <div class="item"><span>صابغة دقن</span><span class="price">50 ج</span></div>
+      <div class="item"><span>حنه</span><span class="price">60 ج</span></div>
+    </div>
+    <div class="card">
+      <h3>🧖‍♂️ قسم البشرة</h3>
+      <div class="item"><span>تنظيف بشرة عادي</span><span class="price">50 ج</span></div>
+      <div class="item"><span>تنظيف بشرة استار</span><span class="price">70 ج</span></div>
+      <div class="item"><span>تنظيف بشرة الوسيم</span><span class="price">100 ج</span></div>
+      <div class="item"><span>تنظيف بشرة ليزر</span><span class="price">200 ج</span></div>
+      <div class="item"><span>ماسك</span><span class="price">20 ج</span></div>
+      <div class="item"><span>شمع</span><span class="price">50 ج</span></div>
+    </div>
+    <div class="card">
+      <h3>✨ قسم الفرد</h3>
+      <div class="item"><span>فرد عادي</span><span class="price">40 ج</span></div>
+      <div class="item"><span>فرد إيطالي</span><span class="price">80 ج</span></div>
+      <div class="item"><span>فرد أمريكي</span><span class="price">80 ج</span></div>
+      <div class="item"><span>فرد بروتين يبدأ من</span><span class="price">350 ج</span></div>
+      <div class="item"><span>معالج كولاجين</span><span class="price">150 ج</span></div>
+      <div class="item"><span>حمام زيت</span><span class="price">80 ج</span></div>
+    </div>
+  </div>
+
+  <div class="notice">⚠️ لا داعي للفصال منعاً للإحراج</div>
+
+  <div class="booking" id="booking">
+    <h2 class="heading" style="margin-bottom:20px">📅 احجز دورك الآن</h2>
+    <form id="bookingForm">
+      <div class="group">
+        <label for="cName">الاسم:</label>
+        <input type="text" id="cName" placeholder="اكتب اسمك هنا..." required>
+      </div>
+      <div class="group">
+        <label for="cPhone">رقم الهاتف:</label>
+        <input type="tel" id="cPhone" placeholder="01xxxxxxxxx" required>
+      </div>
+      <div class="group">
+  <label for="cTime">وقت الحلاقة:</label>
+  <input type="datetime-local" id="cTime" required>
+      </div>
+      <button type="submit" class="wa-btn">إرسال الحجز عبر واتساب 💬</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <p>📍 العنوان: <span>شارع عثمان بن عفان - الأميرية - بجانب كافيه حربي</span></p>
+  <p style="margin-top:8px">إدارة: <span>أ / وسيم</span> | للحجز والاستفسار: <span>01026650479</span></p>
+  <p style="margin-top:8px;font-size:.9rem">جميع الحقوق محفوظة © صالون الوسيم</p>
+</footer>
+
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var name = document.getElementById('cName').value.trim();
+  var phone = document.getElementById('cPhone').value.trim();
+  var time  = document.getElementById('cTime').value.replace('T',' الساعه ');
+  var num = "201026650479";
+  var text = encodeURIComponent("أهلاً صالون الوسيم ✂️\nحجز جديد:\n- الاسم: " + name + "\n- رقم الهاتف: " + phone);
+  window.location.href = "https://whatsapp.com/send?phone=" + num + "&text=" + text;
+});
+</script>
+
+</body>
+</html>
